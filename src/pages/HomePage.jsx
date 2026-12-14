@@ -14,17 +14,11 @@ import TestimonialsSection from '../components/TestimonialsSection';
 import FAQSection from '../components/FAQSection';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
+import defaultSiteData from '../data/defaultSiteData.json';
 
 export default function HomePage() {
   const [loading, setLoading] = useState(true);
-  const [siteData, setSiteData] = useState({
-    content: {},
-    sections: [],
-    projects: [],
-    designs: [],
-    testimonials: [],
-    faqs: []
-  });
+  const [siteData, setSiteData] = useState(defaultSiteData);
 
   // Fetch live site data from backend
   useEffect(() => {

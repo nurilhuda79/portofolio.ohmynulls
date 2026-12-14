@@ -8,10 +8,7 @@ dist/
 !.env.example
 
 # Local database (holds admin credentials and site content)
-data/
-
-# Admin uploads (referenced only from the local database)
-public/uploads/
+/data/
 
 # Design files and captures
 *.fig
@@ -19,6 +16,17 @@ public/uploads/
 *.pdf
 public/figcraft_previews/
 extracted_assets/
+
+# Admin uploads (only track files referenced by defaultSiteData.json)
+!public/uploads/
+public/uploads/*
+!public/uploads/upload-1791962033971-653737125.png
+!public/uploads/upload-1791962561163-524954431.jpeg
+!public/uploads/upload-1794933708236-301728210.png
+!public/uploads/upload-1794933990600-469503802.pdf
+!public/uploads/upload-1791994094956-908645068.png
+!public/uploads/upload-1790926877010-858127000.jpg
+!public/uploads/upload-1791994398126-758003112.jpeg
 
 # OS / editor
 .DS_Store
