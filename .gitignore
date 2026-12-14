@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local database (holds admin credentials and site content)
+data/
+
+# Admin uploads (referenced only from the local database)
+public/uploads/
+
+# Design files and captures
+*.fig
+*.figcraft
+*.pdf
+public/figcraft_previews/
+extracted_assets/
+
+# OS / editor
+.DS_Store
+*.log
+
